@@ -1,0 +1,6 @@
+{
+  "name": "Galaxy Inn Guest House",
+  "description": "Premium and comfortable guest house in Gulshan-e-Jamal, Karachi offering luxurious rooms, 24/7 power backup, secure parking, and exceptional hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
