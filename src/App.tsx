@@ -337,7 +337,7 @@ export default function App() {
         {/* Background Image with Light-Opacity Black Gradient Overlay */}
         <div className="absolute inset-0">
           <img
-            src="/src/assets/images/galaxy_inn_hero_1782900372401.jpg"
+            src="https://i.ibb.co/bf5HqjG/image.png"
             alt="Arslan Guest House Bedroom"
             className="w-full h-full object-cover object-center opacity-45 scale-100 transition-all duration-700"
             referrerPolicy="no-referrer"
